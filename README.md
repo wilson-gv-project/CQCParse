@@ -1,6 +1,4 @@
-[![docs absent](https://img.shields.io/badge/docs-absent-red)](https://www.gnu.org/licenses/lgpl-3.0.html)
 [![License LGPL 3.0](https://img.shields.io/badge/license-LGPL_v3.0-blue)](https://www.gnu.org/licenses/lgpl-3.0.html)
-[![DOI:](https://img.shields.io/badge/DOI-set_it_up-red)](https://www.gnu.org/licenses/lgpl-3.0.html)
 
 # CQCParse
 
@@ -19,7 +17,7 @@ theory) from two Computational Quantum Chemistry (**CQC**) programs: Gaussian 16
 Python 3.12 or newer.
 
 ```
-git clone git@github.com:wlevand/CQCParse.git
+git clone https://github.com/wilson-gv-project/CQCParse.git
 cd CQCParse
 python3 -m venv .venv
 source .venv/bin/activate
