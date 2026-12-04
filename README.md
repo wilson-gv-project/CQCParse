@@ -12,6 +12,20 @@ theory) from two Computational Quantum Chemistry (**CQC**) programs: Gaussian 16
 - Modes numbered by ascending harmonic frequency in every key.
 - An error instead of wrong or empty data, e.g. for a missing section or an imaginary frequency.
 
+## LLM use
+
+LLM (large language model) help in CQCParse:
+
+- Before [PR #5](https://github.com/wilson-gv-project/CQCParse/pull/5): LLMs mostly for questions and advice. Little
+  code written with LLM help, e.g. `CQCParse/relay/modes_reindexing.py` and `tests/test_reindexing.py` (Claude
+  Opus 4.6).
+- PR #5 and later: Claude Code, by Anthropic. Most of PR #5 (readers, tests, docstrings, README), and the changes
+  after PR #5.
+
+The author chose the goal and the design, reviewed the LLM's output, and made every commit.
+
+Contributions with LLM help: a note in the pull request, naming the parts written with LLM help.
+
 ## Installation
 
 Python 3.12 or newer.
